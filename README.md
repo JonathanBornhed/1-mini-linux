@@ -57,3 +57,4 @@ Lists the current user's scheduled cron jobs and inspects system cron directorie
 Inspired by LinPEAS source code, Cron jobs list section (crontab -l and ls).
 
 Source: https://github.com/peass-ng/PEASS-ng
+
