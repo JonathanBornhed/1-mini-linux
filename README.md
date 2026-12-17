@@ -40,3 +40,20 @@ Some commands may require sudo privileges.
 ## Screenshot
 
 ![Script execution](dump.png)
+## Bonus 1 – LinPEAS
+
+LinPEAS was executed without sudo to inspect system security and identify interesting checks.
+
+Two checks inspired by LinPEAS have been implemented in script.sh:
+
+### 1. SUID files
+Searches the filesystem for files with the SUID permission bit enabled.
+
+Inspired by LinPEAS source code, SUID section (find -perm -4000).
+
+### 2. Cron jobs
+Lists the current user's scheduled cron jobs and inspects system cron directories.
+
+Inspired by LinPEAS source code, Cron jobs list section (crontab -l and ls).
+
+Source: https://github.com/peass-ng/PEASS-ng

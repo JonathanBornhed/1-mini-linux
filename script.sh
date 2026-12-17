@@ -43,3 +43,14 @@ echo ""
 echo "[*] Topp 10 processer efter CPU-användning"
 ps aux --sort=-%cpu | head -n 10
 echo ""
+echo "[*] SUID-filer"
+# Inspirerat av LinPEAS: SUID-kontrollen (find -perm -4000)
+find / -type f -perm -4000 ! -path "/dev/*" 2>/dev/null
+
+echo ""
+echo "[*] Cron-jobb"
+# Inspirerat av LinPEAS: Cron jobs list (crontab -l och ls /etc/cron*)
+crontab -l 2>/dev/null
+ls -laR /etc/cron* 2>/dev/null
+
+echo ""
