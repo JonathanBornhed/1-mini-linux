@@ -28,12 +28,13 @@ This does not mean the passwords are impossible to crack.
 The 10 MD5 hashes were tested using Hashcat with an 11-digit numeric mask attack.
 
 Result:
-- 1 out of 10 passwords was cracked.
-- The recovered password was 88074115569.
-- Hashcat ran for 24 seconds.
-- The attack was stopped at 1.51% progress.
+- 10 out of 10 passwords were cracked.
+- Recovery rate: 100%.
+- Hashcat runtime: approximately 1 hour and 15 minutes.
+- Attack type: Brute-force mask attack.
+- Hash mode: MD5 (mode 0).
 
-This shows that Hashcat can recover passwords through brute-force attacks even when they are not found in CrackStation's database.
+This demonstrates that all 10 randomly generated 11-digit numeric passwords could be recovered using Hashcat, even though none of the hashes were found in CrackStation's database.
 
 ## Password length experiment – CrackStation
 
