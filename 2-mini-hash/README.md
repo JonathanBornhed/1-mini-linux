@@ -70,3 +70,24 @@ Result:
 - Flag: `cratectf{hashi_bashi_pumpkin_juice}`
 
 The script is available in `solve-pin2.py`.
+
+## Bonus 2 – Yescrypt with John the Ripper
+
+The Linux shadow file was analyzed to identify the yescrypt hash format.
+
+The hash was extracted using unshadow and tested with John the Ripper.
+
+Attack method:
+- Hash algorithm: yescrypt
+- Dictionary: rockyou.txt
+- Tool: John the Ripper
+- Attack type: Dictionary attack
+
+Result:
+- Username: kali
+- Password: kali
+- 1 out of 1 password hashes cracked.
+
+A Bash script called `crack-yescrypt.sh` was created to automate the process.
+
+The script accepts a shadow file, checks the required tools and wordlist, runs John the Ripper, and displays the results using `john --show`.
