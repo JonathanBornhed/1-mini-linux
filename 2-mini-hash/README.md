@@ -9,7 +9,8 @@
 
 ## Security
 
-Passwords are generated using Python's secrets module.
+Passwords are generated using Python's `secrets` module.
+
 MD5 is used for educational purposes only and should not be used for real password storage.
 
 ## CrackStation test
@@ -20,7 +21,7 @@ Result:
 - 10 out of 10 hashes returned "Not Found".
 - None of the passwords were found in CrackStation's database.
 
-This demonstrates that the passwords were not available in CrackStation's lookup database. It does not mean they are impossible to crack.
+This does not mean the passwords are impossible to crack.
 
 ## Hashcat test
 
@@ -33,3 +34,24 @@ Result:
 - The attack was stopped at 1.51% progress.
 
 This shows that Hashcat can recover passwords through brute-force attacks even when they are not found in CrackStation's database.
+
+## Password length experiment – CrackStation
+
+Sequential numeric passwords starting with 123456789... were tested at different lengths.
+
+Results:
+- 6–10 digits: All tested passwords were found.
+- 11 digits: Not tested as a sequential pattern. The separate test with 10 randomly generated 11-digit passwords returned "Not Found" for all.
+- 12–22 digits: All tested passwords were found.
+- 23–52 digits: Results varied. Some were found and some were not.
+- 53–62 digits: None were found.
+- 63–64 digits: Both were found.
+- 65–77 digits: None were found.
+
+## Reflection
+
+The experiment shows that CrackStation can find some long numeric passwords while failing to find others.
+
+There is no exact maximum password length where CrackStation stops working. The result depends on whether the corresponding hash exists in its database.
+
+Longer and more random passwords are generally harder to crack through brute-force attacks.
