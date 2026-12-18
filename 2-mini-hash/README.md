@@ -55,3 +55,18 @@ The experiment shows that CrackStation can find some long numeric passwords whil
 There is no exact maximum password length where CrackStation stops working. The result depends on whether the corresponding hash exists in its database.
 
 Longer and more random passwords are generally harder to crack through brute-force attacks.
+
+## Bonus 1 – SSM PIN2
+
+The challenge used two hashing algorithms in sequence:
+- First MD5
+- Then SHA-1
+
+A Python script was created to test all 1,000,000 possible six-digit PIN codes.
+
+Result:
+- PIN found: 685407
+- PIN verified successfully on the challenge website.
+- Flag: `cratectf{hashi_bashi_pumpkin_juice}`
+
+The script is available in `solve-pin2.py`.
