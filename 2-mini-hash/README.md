@@ -92,3 +92,11 @@ Result:
 A Bash script called `crack-yescrypt.sh` was created to automate the process.
 
 The script accepts a shadow file, checks the required tools and wordlist, runs John the Ripper, and displays the results using `john --show`.
+
+---
+
+## PWNED! 🔓
+
+Recovered: 10/10
+
+![Pwned](pwned.png)
